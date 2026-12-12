@@ -1,8 +1,9 @@
 # muse-ego-bridge
 
-一个极小的文件桥：让按设计在你的 Mac 上没有终端的远程 AI Agent，通过
-本机 `ego-browser` 命令行执行 JavaScript 任务，并以文件形式读回结构化
-结果。
+一个极小的文件桥：让 **Muse**——按设计在你的 Mac 上没有终端的远程
+个人 AI Agent——接进本机 **ego lite** 浏览器，通过 `ego-browser`
+命令行执行 JavaScript 任务，并以文件形式读回结构化结果。本地 Agent
+本来就能驱动 ego lite，Muse 不能；这座桥补的就是这一段。
 
 > **安全警告，先读这一条。这不是沙箱。** 任务以你的完整用户权限运行：
 > Node 文件系统、子进程、以及你已登录的浏览器会话。任何能写
