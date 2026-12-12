@@ -1,8 +1,10 @@
 # muse-ego-bridge
 
-A tiny file-based bridge that lets a remote AI agent — one that by design has
-no shell on your Mac — run JavaScript tasks through the local `ego-browser`
-CLI and read structured results back as files.
+A tiny file-based bridge that lets **Muse** — a remote personal AI agent
+that by design has no shell on your Mac — reach the local **ego lite**
+browser through the `ego-browser` CLI and read structured results back
+as files. Local agents can already drive ego lite; Muse could not.
+This bridge is the missing connection.
 
 > **Security warning, read first.** This is **not a sandbox**. A task runs
 > with your full user privileges: Node `fs`, `child_process`, and your
